@@ -6,11 +6,11 @@ services:
     buildCommand: pnpm install && pnpm build
     startCommand: pnpm start
     envVars:
-      - key: DISCORD_TOKEN
+      - key: MTU3ODkxNjk0MjI2ODM0MjM0Nw.GuA9tz.b1ebPQ3nheKLBoYfVL7L1qSnf7X8rn8NWiKTG0
         sync: false
-      - key: GUILD_ID
+      - key: 1578864568690806818
         sync: false
-      - key: CHANNEL_ID
+      - key: 1578864570574049365
         sync: false
-      - key: PORT
+      - key: 10000
         value: 10000
